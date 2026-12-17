@@ -206,9 +206,6 @@ By participating in IHR, you are expected to follow our [Code of Conduct](https:
 As you could guess most of the interaction for contributing to IHR happens on our github: 
 https://github.com/InternetHealthReport/
 
-You can also find us on slack:
-https://join.slack.com/t/internethealthreport/shared_invite/zt-30v0csvok-4vOSUyIkkAlM1grwT3ClYA
-
 Or just get in touch with us by email: **admin@ihr.live**
 
 # 6. Further reading & watching
